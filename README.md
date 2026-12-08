@@ -17,8 +17,10 @@ over time.
 
 ## How I built it
 
-1. **Data preparation.** I imported three CSVs into Power Query, profiled
-   the data, and used a Left Anti join to check for unmatched records.
+1. **Data cleaning and validation.** I imported the Customers, Orders,
+   and Order Items CSVs into Power Query. I profiled and cleaned the
+   data, flagged records for review, and used a Left Anti join to
+   check for unmatched records between tables.
 2. **Data modeling.** I connected Customers to Orders and Orders to
    Order Items so I could analyze order status alongside item revenue.
 3. **DAX measures.** I calculated order counts, item revenue, and
